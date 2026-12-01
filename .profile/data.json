@@ -1,13 +1,13 @@
 {
- "key": "b636e5e8",
- "stars": 23,
- "contributions": 1045,
+ "key": "456fe084",
+ "stars": 24,
+ "contributions": 1088,
  "repos": 24,
  "followers": 2,
  "languages": [
   [
    "Dart",
-   9342315
+   9630750
   ],
   [
    "Rust",
@@ -22,16 +22,16 @@
    477980
   ],
   [
-   "C++",
-   121640
-  ],
-  [
    "Kotlin",
-   106119
+   138282
   ],
   [
-   "CSS",
-   80907
+   "Go",
+   129289
+  ],
+  [
+   "C++",
+   121643
   ]
  ],
  "days": [
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 47,
     "day": 1,
     "today": true
    },
@@ -245,6 +245,15 @@
    "topics": []
   },
   {
+   "name": "Kapro-backend",
+   "url": "https://github.com/Araryarch67/Kapro-backend",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Go",
+   "topics": []
+  },
+  {
    "name": "ets-hackathon-be",
    "url": "https://github.com/Araryarch67/ets-hackathon-be",
    "text": "ets backend",
@@ -310,15 +319,6 @@
   {
    "name": "Araryarch67",
    "url": "https://github.com/Araryarch67/Araryarch67",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "Kapro-backend",
-   "url": "https://github.com/Araryarch67/Kapro-backend",
    "text": "",
    "fork": false,
    "stars": 0,
