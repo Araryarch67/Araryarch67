@@ -1,13 +1,13 @@
 {
- "key": "456fe084",
+ "key": "d95faa3",
  "stars": 24,
- "contributions": 1088,
+ "contributions": 1107,
  "repos": 24,
  "followers": 2,
  "languages": [
   [
    "Dart",
-   9630750
+   9948138
   ],
   [
    "Rust",
@@ -31,7 +31,7 @@
   ],
   [
    "C++",
-   121643
+   121587
   ]
  ],
  "days": [
@@ -123,16 +123,20 @@
    {
     "c": 47,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 19,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 10,
+  "current": 11,
   "longest": 23
  },
  "pins": [
