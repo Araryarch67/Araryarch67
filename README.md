@@ -12,6 +12,8 @@
 
 <a href="https://github.com/Araryarch67/voice-changer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-voice-changer-dark.svg"><img src="assets/project-voice-changer-light.svg" width="49%" alt="voice-changer"></picture></a>&nbsp;<a href="https://github.com/Araryarch67/OpenPlant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-openplant-dark.svg"><img src="assets/project-openplant-light.svg" width="49%" alt="OpenPlant"></picture></a>
 
+<a href="https://github.com/Araryarch67/pod-opencode"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pod-opencode-dark.svg"><img src="assets/project-pod-opencode-light.svg" width="49%" alt="pod-opencode"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
