@@ -1,21 +1,21 @@
 {
- "key": "39760769",
- "stars": 24,
- "contributions": 1229,
- "repos": 24,
+ "key": "ea8ad87d",
+ "stars": 26,
+ "contributions": 1241,
+ "repos": 25,
  "followers": 3,
  "languages": [
   [
    "Dart",
-   10544910
+   10613180
   ],
   [
    "Rust",
-   2133561
+   2522861
   ],
   [
    "TypeScript",
-   896201
+   902782
   ],
   [
    "Python",
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 25,
+    "c": 37,
     "day": 5,
     "today": true
    }
@@ -166,7 +166,7 @@
    "url": "https://github.com/Araryarch67/Riflay",
    "text": "Multiplatform Youtube Music Client",
    "fork": false,
-   "stars": 5,
+   "stars": 6,
    "language": "Dart",
    "topics": [
     "audiophile",
@@ -204,6 +204,15 @@
    "stars": 2,
    "language": "Python",
    "topics": []
+  },
+  {
+   "name": "Castella",
+   "url": "https://github.com/Araryarch67/Castella",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
   }
  ],
  "all": [
@@ -212,7 +221,7 @@
    "url": "https://github.com/Araryarch67/Riflay",
    "text": "Multiplatform Youtube Music Client",
    "fork": false,
-   "stars": 5,
+   "stars": 6,
    "language": "Dart",
    "topics": [
     "audiophile",
@@ -267,6 +276,15 @@
    "fork": false,
    "stars": 2,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Castella",
+   "url": "https://github.com/Araryarch67/Castella",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
    "topics": []
   },
   {
