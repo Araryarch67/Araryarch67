@@ -1,17 +1,17 @@
 {
- "key": "746623bc",
+ "key": "d6cd991d",
  "stars": 26,
- "contributions": 1255,
+ "contributions": 1261,
  "repos": 25,
  "followers": 3,
  "languages": [
   [
    "Dart",
-   10613180
+   10640766
   ],
   [
    "Rust",
-   2541370
+   2568295
   ],
   [
    "TypeScript",
@@ -23,7 +23,7 @@
   ],
   [
    "Kotlin",
-   146628
+   156998
   ],
   [
    "C++",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 14,
+    "c": 20,
     "day": 6,
     "today": true
    },
