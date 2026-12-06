@@ -1,7 +1,7 @@
 {
- "key": "ea8ad87d",
+ "key": "746623bc",
  "stars": 26,
- "contributions": 1241,
+ "contributions": 1255,
  "repos": 25,
  "followers": 3,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "Rust",
-   2522861
+   2541370
   ],
   [
    "TypeScript",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 16,
-    "day": 15,
-    "today": false
-   },
-   {
-    "c": 25,
-    "day": 16,
-    "today": false
-   },
-   {
-    "c": 35,
-    "day": 17,
-    "today": false
-   },
-   {
-    "c": 5,
-    "day": 18,
-    "today": false
-   },
-   {
-    "c": 5,
-    "day": 19,
-    "today": false
-   },
-   {
-    "c": 12,
-    "day": 20,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 21,
-    "today": false
-   }
-  ],
   [
    {
     "c": 9,
@@ -143,12 +106,25 @@
    {
     "c": 37,
     "day": 5,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 14,
+    "day": 6,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 14,
+  "current": 15,
   "longest": 23
  },
  "pins": [
