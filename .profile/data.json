@@ -1,13 +1,13 @@
 {
- "key": "db5d064c",
+ "key": "8267f36c",
  "stars": 27,
- "contributions": 1307,
+ "contributions": 1312,
  "repos": 28,
  "followers": 3,
  "languages": [
   [
    "Dart",
-   10823340
+   10834262
   ],
   [
    "Rust",
@@ -23,7 +23,7 @@
   ],
   [
    "Go",
-   316832
+   329432
   ],
   [
    "Kotlin",
@@ -133,14 +133,18 @@
    {
     "c": 20,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 19,
+  "current": 20,
   "longest": 23
  },
  "pins": [
