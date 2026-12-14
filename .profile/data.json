@@ -1,13 +1,13 @@
 {
- "key": "3aeff2",
- "stars": 27,
- "contributions": 1368,
- "repos": 28,
+ "key": "89909fee",
+ "stars": 28,
+ "contributions": 1382,
+ "repos": 29,
  "followers": 3,
  "languages": [
   [
    "Dart",
-   10995456
+   11024893
   ],
   [
    "Rust",
@@ -15,7 +15,7 @@
   ],
   [
    "TypeScript",
-   902758
+   1007508
   ],
   [
    "Python",
@@ -27,11 +27,11 @@
   ],
   [
    "Kotlin",
-   173552
+   175346
   ],
   [
-   "JavaScript",
-   137594
+   "CSS",
+   144215
   ]
  ],
  "days": [
@@ -111,11 +111,15 @@
   ],
   [
    {
-    "c": 5,
+    "c": 14,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 22,
+  "current": 23,
   "longest": 23
  },
  "pins": [
@@ -252,6 +256,15 @@
    "fork": false,
    "stars": 2,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "sisjar-game",
+   "url": "https://github.com/Araryarch67/sisjar-game",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
    "topics": []
   },
   {
