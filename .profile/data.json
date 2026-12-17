@@ -1,6 +1,6 @@
 {
- "key": "c7780fe2",
- "stars": 28,
+ "key": "3ff1b28e",
+ "stars": 29,
  "contributions": 1410,
  "repos": 31,
  "followers": 3,
@@ -271,6 +271,15 @@
    "topics": []
   },
   {
+   "name": "riri",
+   "url": "https://github.com/Araryarch67/riri",
+   "text": "its like niri but on windows, fork repo from `Lemxy/WinRust`",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
+  {
    "name": "sisjar-game",
    "url": "https://github.com/Araryarch67/sisjar-game",
    "text": "",
@@ -367,15 +376,6 @@
    "fork": true,
    "stars": 1,
    "language": "Lua",
-   "topics": []
-  },
-  {
-   "name": "riri",
-   "url": "https://github.com/Araryarch67/riri",
-   "text": "its like niri but on windows, fork repo from `Lemxy/WinRust`",
-   "fork": false,
-   "stars": 0,
-   "language": "Rust",
    "topics": []
   },
   {
