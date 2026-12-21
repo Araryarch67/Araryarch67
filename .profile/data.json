@@ -1,5 +1,5 @@
 {
- "key": "dfc949bb",
+ "key": "249b39da",
  "stars": 30,
  "contributions": 1443,
  "repos": 31,
@@ -113,9 +113,13 @@
    {
     "c": 29,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
