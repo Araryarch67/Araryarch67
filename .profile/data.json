@@ -1,17 +1,17 @@
 {
- "key": "47d9cfd7",
- "stars": 32,
+ "key": "9f6c8670",
+ "stars": 33,
  "contributions": 1492,
  "repos": 33,
  "followers": 4,
  "languages": [
   [
    "Dart",
-   11347340
+   11509054
   ],
   [
    "Rust",
-   6435660
+   6635666
   ],
   [
    "TypeScript",
@@ -154,7 +154,7 @@
    "url": "https://github.com/Araryarch67/Riflay",
    "text": "Multiplatform Youtube Music Client",
    "fork": false,
-   "stars": 7,
+   "stars": 8,
    "language": "Dart",
    "topics": [
     "audiophile",
@@ -185,18 +185,18 @@
    "topics": []
   },
   {
-   "name": "pod-opencode",
-   "url": "https://github.com/Araryarch67/pod-opencode",
-   "text": "using opencode for pod ( projectlibre )",
-   "fork": false,
-   "stars": 2,
-   "language": "Python",
-   "topics": []
-  },
-  {
    "name": "Castella",
    "url": "https://github.com/Araryarch67/Castella",
    "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Donat",
+   "url": "https://github.com/Araryarch67/Donat",
+   "text": "Download Anyting",
    "fork": false,
    "stars": 1,
    "language": "Rust",
@@ -209,7 +209,7 @@
    "url": "https://github.com/Araryarch67/Riflay",
    "text": "Multiplatform Youtube Music Client",
    "fork": false,
-   "stars": 7,
+   "stars": 8,
    "language": "Dart",
    "topics": [
     "audiophile",
