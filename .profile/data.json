@@ -1,13 +1,13 @@
 {
- "key": "12f061ce",
- "stars": 33,
- "contributions": 1523,
- "repos": 33,
+ "key": "f123abb5",
+ "stars": 35,
+ "contributions": 1563,
+ "repos": 35,
  "followers": 4,
  "languages": [
   [
    "Dart",
-   11529622
+   11829114
   ],
   [
    "Rust",
@@ -18,8 +18,12 @@
    1021907
   ],
   [
+   "QML",
+   612606
+  ],
+  [
    "Python",
-   483021
+   592292
   ],
   [
    "Go",
@@ -27,11 +31,7 @@
   ],
   [
    "Kotlin",
-   262978
-  ],
-  [
-   "CSS",
-   147236
+   263097
   ]
  ],
  "days": [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 31,
+    "c": 71,
     "day": 24,
     "today": true
    },
@@ -268,6 +268,24 @@
    "fork": false,
    "stars": 2,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Shinny",
+   "url": "https://github.com/Araryarch67/Shinny",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "Ararya-Shell",
+   "url": "https://github.com/Araryarch67/Ararya-Shell",
+   "text": "my hyprland shell, inspired by caelestia",
+   "fork": false,
+   "stars": 1,
+   "language": "QML",
    "topics": []
   },
   {
