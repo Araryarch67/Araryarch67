@@ -1,29 +1,29 @@
 {
- "key": "5cc93309",
- "stars": 35,
- "contributions": 1563,
+ "key": "bb73b7e9",
+ "stars": 36,
+ "contributions": 1601,
  "repos": 35,
  "followers": 4,
  "languages": [
   [
    "Dart",
-   11846951
+   11876719
   ],
   [
    "Rust",
    6635666
   ],
   [
+   "QML",
+   1035531
+  ],
+  [
    "TypeScript",
    1021907
   ],
   [
-   "QML",
-   657896
-  ],
-  [
    "Python",
-   593460
+   833655
   ],
   [
    "Go",
@@ -133,14 +133,18 @@
    {
     "c": 71,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 38,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 8,
+  "current": 9,
   "longest": 24
  },
  "pins": [
@@ -235,6 +239,15 @@
    "topics": []
   },
   {
+   "name": "Ararya-Shell",
+   "url": "https://github.com/Araryarch67/Ararya-Shell",
+   "text": "my hyprland shell, inspired by caelestia",
+   "fork": false,
+   "stars": 2,
+   "language": "QML",
+   "topics": []
+  },
+  {
    "name": "voice-changer",
    "url": "https://github.com/Araryarch67/voice-changer",
    "text": "リアルタイムボイスチェンジャー Realtime Voice Changer",
@@ -277,15 +290,6 @@
    "fork": false,
    "stars": 1,
    "language": "Dart",
-   "topics": []
-  },
-  {
-   "name": "Ararya-Shell",
-   "url": "https://github.com/Araryarch67/Ararya-Shell",
-   "text": "my hyprland shell, inspired by caelestia",
-   "fork": false,
-   "stars": 1,
-   "language": "QML",
    "topics": []
   },
   {
