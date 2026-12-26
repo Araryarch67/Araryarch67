@@ -1,7 +1,7 @@
 {
- "key": "a47d9b6f",
+ "key": "6cc801f8",
  "stars": 36,
- "contributions": 1633,
+ "contributions": 1641,
  "repos": 35,
  "followers": 4,
  "languages": [
@@ -15,11 +15,11 @@
   ],
   [
    "QML",
-   1310071
+   1479646
   ],
   [
    "Python",
-   1082029
+   1269230
   ],
   [
    "TypeScript",
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 10,
+    "c": 18,
     "day": 26,
     "today": true
    }
@@ -197,21 +197,21 @@
    "topics": []
   },
   {
-   "name": "Castella",
-   "url": "https://github.com/Araryarch67/Castella",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "Rust",
-   "topics": []
-  },
-  {
    "name": "Donat",
    "url": "https://github.com/Araryarch67/Donat",
    "text": "Download Anyting",
    "fork": false,
    "stars": 1,
    "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Ararya-Shell",
+   "url": "https://github.com/Araryarch67/Ararya-Shell",
+   "text": "my hyprland shell, inspired by caelestia",
+   "fork": false,
+   "stars": 2,
+   "language": "QML",
    "topics": []
   }
  ],
