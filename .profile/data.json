@@ -1,7 +1,7 @@
 {
- "key": "8905ba93",
+ "key": "9525b19c",
  "stars": 37,
- "contributions": 1658,
+ "contributions": 1666,
  "repos": 36,
  "followers": 4,
  "languages": [
@@ -11,15 +11,15 @@
   ],
   [
    "Rust",
-   6635666
+   6839983
   ],
   [
    "QML",
-   1595340
+   1601240
   ],
   [
    "Python",
-   1430638
+   1353219
   ],
   [
    "TypeScript",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 15,
+    "c": 23,
     "day": 27,
     "today": true
    },
@@ -269,7 +269,7 @@
    "text": "A Corestrap alternative for Linux, on top of Sober",
    "fork": false,
    "stars": 1,
-   "language": "Python",
+   "language": "Rust",
    "topics": []
   },
   {
