@@ -1,8 +1,8 @@
 {
- "key": "ea5adc26",
- "stars": 36,
- "contributions": 1649,
- "repos": 35,
+ "key": "8905ba93",
+ "stars": 37,
+ "contributions": 1658,
+ "repos": 36,
  "followers": 4,
  "languages": [
   [
@@ -15,11 +15,11 @@
   ],
   [
    "QML",
-   1523670
+   1595340
   ],
   [
    "Python",
-   1353219
+   1430638
   ],
   [
    "TypeScript",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 6,
+    "c": 15,
     "day": 27,
     "today": true
    },
@@ -260,6 +260,15 @@
    "text": "",
    "fork": false,
    "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Bachira",
+   "url": "https://github.com/Araryarch67/Bachira",
+   "text": "A Corestrap alternative for Linux, on top of Sober",
+   "fork": false,
+   "stars": 1,
    "language": "Python",
    "topics": []
   },
