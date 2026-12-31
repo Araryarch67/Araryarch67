@@ -1,7 +1,7 @@
 {
- "key": "c296c21f",
- "stars": 38,
- "contributions": 1790,
+ "key": "8f21d7b6",
+ "stars": 39,
+ "contributions": 1797,
  "repos": 37,
  "followers": 5,
  "languages": [
@@ -11,11 +11,11 @@
   ],
   [
    "Rust",
-   8115531
+   8339938
   ],
   [
    "QML",
-   2235992
+   2273731
   ],
   [
    "Python",
@@ -128,15 +128,19 @@
    {
     "c": 20,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 14,
+  "current": 15,
   "longest": 24
  },
  "pins": [
@@ -231,6 +235,15 @@
    "topics": []
   },
   {
+   "name": "OpenKlip",
+   "url": "https://github.com/Araryarch67/OpenKlip",
+   "text": "Klip Everything",
+   "fork": false,
+   "stars": 2,
+   "language": "Rust",
+   "topics": []
+  },
+  {
    "name": "Ararya-Shell",
    "url": "https://github.com/Araryarch67/Ararya-Shell",
    "text": "my hyprland shell, inspired by caelestia",
@@ -273,15 +286,6 @@
    "fork": false,
    "stars": 2,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "OpenKlip",
-   "url": "https://github.com/Araryarch67/OpenKlip",
-   "text": "Klip Everything",
-   "fork": false,
-   "stars": 1,
-   "language": "Rust",
    "topics": []
   },
   {
