@@ -1,7 +1,7 @@
 {
- "key": "8f21d7b6",
- "stars": 39,
- "contributions": 1797,
+ "key": "c18b7966",
+ "stars": 42,
+ "contributions": 1799,
  "repos": 37,
  "followers": 5,
  "languages": [
@@ -11,11 +11,11 @@
   ],
   [
    "Rust",
-   8339938
+   8451818
   ],
   [
    "QML",
-   2273731
+   2294819
   ],
   [
    "Python",
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 9,
     "day": 31,
     "today": true
    },
@@ -158,7 +158,7 @@
    "url": "https://github.com/Araryarch67/Riflay",
    "text": "Multiplatform Youtube Music Client",
    "fork": false,
-   "stars": 8,
+   "stars": 9,
    "language": "Dart",
    "topics": [
     "audiophile",
@@ -193,7 +193,7 @@
    "url": "https://github.com/Araryarch67/Donat",
    "text": "Download Anyting",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Rust",
    "topics": []
   },
@@ -202,7 +202,7 @@
    "url": "https://github.com/Araryarch67/Ararya-Shell",
    "text": "my hyprland shell, inspired by caelestia",
    "fork": false,
-   "stars": 2,
+   "stars": 3,
    "language": "QML",
    "topics": []
   }
@@ -213,7 +213,7 @@
    "url": "https://github.com/Araryarch67/Riflay",
    "text": "Multiplatform Youtube Music Client",
    "fork": false,
-   "stars": 8,
+   "stars": 9,
    "language": "Dart",
    "topics": [
     "audiophile",
@@ -235,6 +235,15 @@
    "topics": []
   },
   {
+   "name": "Ararya-Shell",
+   "url": "https://github.com/Araryarch67/Ararya-Shell",
+   "text": "my hyprland shell, inspired by caelestia",
+   "fork": false,
+   "stars": 3,
+   "language": "QML",
+   "topics": []
+  },
+  {
    "name": "OpenKlip",
    "url": "https://github.com/Araryarch67/OpenKlip",
    "text": "Klip Everything",
@@ -244,12 +253,12 @@
    "topics": []
   },
   {
-   "name": "Ararya-Shell",
-   "url": "https://github.com/Araryarch67/Ararya-Shell",
-   "text": "my hyprland shell, inspired by caelestia",
+   "name": "Donat",
+   "url": "https://github.com/Araryarch67/Donat",
+   "text": "Download Anyting",
    "fork": false,
    "stars": 2,
-   "language": "QML",
+   "language": "Rust",
    "topics": []
   },
   {
@@ -313,15 +322,6 @@
    "fork": false,
    "stars": 1,
    "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "Donat",
-   "url": "https://github.com/Araryarch67/Donat",
-   "text": "Download Anyting",
-   "fork": false,
-   "stars": 1,
-   "language": "Rust",
    "topics": []
   },
   {
